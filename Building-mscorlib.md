@@ -5,6 +5,7 @@ Using `windres` from GNU Binutils for native resource generation and [mingwrt an
 Preliminary attempt: https://github.com/saper/coreclr/tree/work04
 
 Issues:
+- [x] Use CLR host command to run .NET utilities (`mono ...` or `corerun ....`)
 - [x] `xbuild` does not accept `Condition="!Exists($(NuGetToolPath))"` need to change to `Condition="!Exists('$(NuGetToolPath)')"` - according to https://github.com/dotnet/corefx/pull/286 xbuild's behaviour is correct
 - [x] Use `windres` for non-Windows platforms
 - [ ] No `DownloadTask` for nuget.exe
