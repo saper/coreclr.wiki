@@ -13,7 +13,7 @@ Issues:
 
 - [x] Use `windres` for non-Windows platforms
 
-- [ ] No `DownloadTask` for nuget.exe
+- [ ] No `DownloadFile` for nuget.exe
 
 - [ ] [Mono bug 24211](https://bugzilla.xamarin.com/show_bug.cgi?id=24211) Property references in item metadata are not resolved - causes `/tmp/tmp63e516d3.tmp: DefineConstants: not found` problem
 
