@@ -9,7 +9,7 @@ Issues:
 
 - [x] Lowercase names for utilities
 
-- [x] `xbuild` does not accept `Condition="!Exists($(NuGetToolPath))"` need to change to `Condition="!Exists('$(NuGetToolPath)')"` - according to https://github.com/dotnet/corefx/pull/286 xbuild's behaviour is correct - filed [Mono bug 31444](https://bugzilla.xamarin.com/show_bug.cgi?id=31444) for discussion.
+- [x] [Mono bug 31444](https://bugzilla.xamarin.com/show_bug.cgi?id=31444): `xbuild` does not accept `Condition="!Exists($(NuGetToolPath))"` need to change to `Condition="!Exists('$(NuGetToolPath)')"` - according to https://github.com/dotnet/corefx/pull/286 xbuild's behaviour is correct - filed [bug](https://bugzilla.xamarin.com/show_bug.cgi?id=31444) for discussion.
 
 - [x] Use `windres` for non-Windows platforms
 
@@ -19,7 +19,7 @@ Issues:
 
 - [ ] `error : Error building target GenerateSplitStringResources: Object reference not set to an instance of an object`
 
-- [ ] crash in `$([MSBuild]::MakeRelative($(BclSourcesRoot), %(Identity))`
+- [ ] [Mono bug 31445](https://bugzilla.xamarin.com/show_bug.cgi?id=31445) crash in `$([MSBuild]::MakeRelative($(BclSourcesRoot), %(Identity))`
 
 - [ ] unimplemented `$(registry:...`
 
