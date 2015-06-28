@@ -9,7 +9,7 @@ Issues:
 
 - [x] Lowercase names for utilities
 
-- [x] `xbuild` does not accept `Condition="!Exists($(NuGetToolPath))"` need to change to `Condition="!Exists('$(NuGetToolPath)')"` - according to https://github.com/dotnet/corefx/pull/286 xbuild's behaviour is correct
+- [x] `xbuild` does not accept `Condition="!Exists($(NuGetToolPath))"` need to change to `Condition="!Exists('$(NuGetToolPath)')"` - according to https://github.com/dotnet/corefx/pull/286 xbuild's behaviour is correct - filed [Mono bug 31444](https://bugzilla.xamarin.com/show_bug.cgi?id=31444) for discussion.
 
 - [x] Use `windres` for non-Windows platforms
 
